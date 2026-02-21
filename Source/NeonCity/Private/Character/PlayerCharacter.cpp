@@ -17,19 +17,20 @@ APlayerCharacter::APlayerCharacter(const FObjectInitializer& ObjectInitializer) 
 	Camera = CreateDefaultSubobject<UCameraComponent>(TEXT("FollowCamera"));
 	Camera->SetupAttachment(CameraBoom, USpringArmComponent::SocketName);
 	Camera->bUsePawnControlRotation = false;
-PlayerMovementComponent = Cast<UPlayerMovementComponent>(GetCharacterMovement());
+	PlayerMovementComponent = Cast<UPlayerMovementComponent>(GetCharacterMovement());
 
 	if (!PlayerMovementComponent)
 	{
 		UE_LOG(LogTemp, Error, TEXT("%s: PlayerMovementComponent is null in BeginPlay. Check that UPlayerMovementComponent inherits from UCharacterMovementComponent and that the Pawn's MovementComponentClass is set to your class (BP defaults)."), *GetName());
 	}
+
 }
 
 // Called when the game starts or when spawned
 void APlayerCharacter::BeginPlay()
 {
 	Super::BeginPlay();
-	
+
 	
 }
 

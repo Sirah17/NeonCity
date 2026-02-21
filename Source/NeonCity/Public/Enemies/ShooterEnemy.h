@@ -6,9 +6,6 @@
 #include "EnemyCharacter.h"
 #include "ShooterEnemy.generated.h"
 
-/**
- * 
- */
 UCLASS()
 class NEONCITY_API AShooterEnemy : public AEnemyCharacter
 {

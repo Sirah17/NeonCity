@@ -212,6 +212,7 @@ bool UPlayerMovementComponent::CanStand()
 
 void UPlayerMovementComponent::CheckForWall()
 {
+    if (!PawnOwner) return;
     // Only check for wall if player is falling (i.e. in-air), typical for wallrun triggers.
     if (IsFalling())
     {
